@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="./home.css">
+    <title>טופס הזמנות</title>
+    <style>
+     body {
+    font-family: Arial, sans-serif;
+    background-color:antiquewhite;
+    align-items: center;
+    height: 30vh;
+    width:200vh;
+}
+
+.order-container {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 150vh;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    margin-left: 220px;
+   
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    position:static;
+}
+
+label {
+    margin-bottom: 8px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+#input1
+{
+    font-weight: bold;
+    background-color: #3498db;
+    padding: 10px;
+    font-size: 1.5em;
+}
+footer
+{
+    height: auto;
+    width: auto;
+}
+
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="./home.html"><img  src="./image/לוגו-לאתר.png" alt="logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li> <a class="shop" href="./home5.html"><img width="40px"
+                    height="40px" src="./image/download.png" alt=""></a></li>
+                <li><a href="./home7.html">כניסה </a></li>
+                <li><a href="./home4.html">הכלבים שלנו</a></li>
+                <li><a href="./home3.html">מוצרים</a></li>
+                <li><a href="./home2.html">צור קשר</a></li>
+                
+            </ul>
+        </nav>
+   
+
+</header>
+<div class="order-container">
+    <form action="./home9.html" class="order-form">
+        <h1 >טופס הזמנות</h1>
+        <br>
+        <h2>פרטים אישיים</h2> 
+        <label for="name">שם מוצר:</label>
+        <input type="text" name="name" id="name">
+        <label for="-מספר">כמות מוצר:</label>
+        <input type="number">
+        
+        <label for="firstName">שם:</label>
+        <input type="text" id="firstName" name="firstName" required>
+
+        <label for="lastName">שם משפחה:</label>
+        <input type="text" id="lastName" name="lastName" required>
+
+        <label for="phone">מספר טלפון:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="email">אימייל:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="address">כתובת:</label>
+        <input type="text" id="address" name="address" required>
+
+        <label for="houseNumber">מספר בית:</label>
+        <input type="text" id="houseNumber" name="houseNumber" required>
+
+        <label for="apartmentNumber">מספר דירה:</label>
+        <input type="text" id="apartmentNumber" name="apartmentNumber">
+
+        <label for="city">עיר:</label>
+        <input type="text" id="city" name="city" required>
+
+        <label for="floor">קומה:</label>
+        <input type="text" id="floor" name="floor">
+
+        <label for="entranceCode">קוד כניסה:</label>
+        <input type="text" id="entranceCode" name="entranceCode">
+
+        <label for="comments">הערות:</label>
+        <textarea id="comments" name="comments" rows="4"></textarea>
+        <h2>פרטי חשבון</h2>
+        <label for="deliveryMethod">שיטת משלוח:</label>
+        <select id="deliveryMethod" name="deliveryMethod" required>
+            <option value="selfPickup">איסוף עצמי</option>
+            <option value="delivery">משלוח עם שליח</option>
+        </select>
+
+        <h2>בחר שיטת תשלום</h2>
+        <label for="paymentMethod">שיטת תשלום:</label>
+        <select id="paymentMethod" name="paymentMethod" required>
+            <option value="creditCard">כרטיס אשראי</option>
+            <option value="phoneOrder">הזמנה טלפונית</option>
+        </select>
+        <h2>בחר סניף לאיסוף/משלוח</h2>
+        <select id="branch" name="branch">
+            <option value="tlv">תל אביב</option>
+            <option value="haifa">פתח תקווה</option>
+            <option value="jerusalem">כפר סבא</option>
+        </select>
+        <h2>בחר מספר תשלומים</h2>
+        <select id="installments" name="installments">
+            <option value="1">1 תשלום</option>
+            <option value="2">2 תשלומים</option>
+            <option value="3">3 תשלומים</option>
+            </select>
+         
+       <input id="input1" type="submit" value="להמשך תשלום">
+            </form> 
+</div>
+        <footer>
+                <table >
+               <tr> <h1>שעות פעילות</h1></tr>
+                
+                
+                   <tr> <td>יום ראשון-8:00-17:00</td></tr>
+                    <tr><td >יום שני-:8:00-17:00</td></tr>
+                    <tr><td>יום שלישי-8:00-17:00</td></tr>
+                   <tr> <td>יום רביעי-8:00-17:00</td></tr>
+                    <tr><td>יום חמישי-8:00-17:00</td></tr>
+                    <tr><td>יום שישי-8:00-15:00</td></tr>
+                    <tr><td>יום שבת-סגור</td></tr>
+               
+            </table>
+                    <table>
+            
+               <tr> <h1>סניפים</h1></tr>
+            
+                <tr><td>ראשון לציון-הברקת 10 -מספר טלפון-0501246521</td></tr>
+               <tr> <td>כפר סבא-הגליל 36-מספר טלפון-0524565224<td></tr>
+                <tr><td>פתח תקווה-יהודה הלוי 26-מספר טלפון-0586412089</td></tr>
+                
+            </table>
+            
+            
+            <p >כל הזכויות שמורות &copy; 2023 חנות הכלבים.</p>
+            </footer>
+            </body>
+            </html>

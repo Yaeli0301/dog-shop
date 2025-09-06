@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מוצרים למכירה לכלבים</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+    height: fit-content;
+    text-align: center;
+    width: 100%;
+        }
+         nav {
+    background-color:#333;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  nav ul li {
+    flex: 1;
+  }
+  
+  nav ul li a {
+    color: #fefafae5;
+    display: block;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+  }
+         header {
+    background-color: #f8f4f4;
+    padding: 20px;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+   
+  }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        
+        th, td {
+            text-align: center;
+            padding: 8px;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        .quantity-input {
+            width: 50px;
+        }
+        
+        .add-to-cart {
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            padding: 8px 16px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+        
+        .product-image {
+            width: 100px;
+        }
+        .footer
+        {
+         background-color: #333;
+         color: #fff;
+         text-align: center;
+         align-items: center;
+         padding: 5px;
+        }
+        #tr
+        {
+            background-color: #333;
+    color: #fff;
+    align-items: center;
+    
+        }
+        .shop
+{
+  display: flex;
+  flex-direction: column;
+  float:left;
+ background-color: #fffafaf1;
+
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="./home.html"><img  src="./image/לוגו-לאתר.png" alt="logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li> <a class="shop" href="./home5.html"><img width="40px"
+                    height="40px" src="./image/download.png" alt=""></a></li>
+                <li><a href="./home7.html">כניסה </a></li>
+                <li><a href="./home4.html">הכלבים שלנו</a></li>
+                <li><a href="./home3.html">מוצרים</a></li>
+                <li><a href="./home2.html">צור קשר</a></li>
+                
+            </ul>
+        </nav>
+    
+
+</header>
+    <h1>מוצרים למכירה לכלבים</h1>
+    <table>
+        <tr>
+            <th>תמונה</th>
+            <th>שם המוצר</th>
+            <th>מחיר</th>
+            <th>הוסף לעגלה</th>
+        </tr>
+        <tr>
+            <td><img src="./image/חטיפים-ועצמות.png.webp" alt="תמונת מוצר 1" class="product-image"></td>
+            <td> חטיפים</td>
+            <td>50</td>
+            <td><a href="./home5.html"><button class="add-to-cart">הוסף</button></a></td>
+        </tr>
+        <tr>
+            <td><img src="./image/מזון-וחטיפים-טבעיים.png.webp" alt="תמונת מוצר 2" class="product-image"></td>
+            <td>מזון-וחטיפים-טבעיים</td>
+            <td>100</td>
+            <td><a href="./home5.html"><button class="add-to-cart">הוסף</button></a></td>
+        </tr>
+        <tr>
+            <td><img src="./image/מיטות-ומלונות.png.webp" alt="תמונת מוצר 3" class="product-image"></td>
+            <td> מיטות-ומלונות</td>
+            <td>80</td>
+            <td><a href="./home5.html"><button class="add-to-cart">הוסף</button></a></td>
+        </tr>
+        <tr>
+            <tr>
+                <td><img src="./image/קולרים-ורצועות.png.webp" alt="תמונת מוצר 1" class="product-image"></td>
+                <td> קולרים-ורצועות</td>
+                <td>60</td>
+                <td><a href="./home5.html"><button class="add-to-cart">הוסף</button></a></td>
+            </tr>
+            <tr>
+                <td><img src="./image/קערות-ואביזרים.png.webp" alt="תמונת מוצר 1" class="product-image"></td>
+                <td> קערות-ואביזרים</td>
+                <td>58</td>
+                <td><a href="./home5.html"><button class="add-to-cart">הוסף</button></a></td>
+            </tr>
+            </table>
+            <div class="footer">
+            <footer>
+                <table >
+               <tr> <h1>שעות פעילות</h1></tr>
+                
+                
+                   <tr id="tr"> <td>יום ראשון-8:00-17:00</td></tr>
+                    <tr id="tr"><td >יום שני-:8:00-17:00</td></tr>
+                    <tr id="tr" ><td>יום שלישי-8:00-17:00</td></tr>
+                   <tr id="tr" > <td>יום רביעי-8:00-17:00</td></tr>
+                    <tr id="tr"><td>יום חמישי-8:00-17:00</td></tr>
+                    <tr id="tr"><td>יום שישי-8:00-15:00</td></tr>
+                    <tr id="tr"><td>יום שבת-סגור</td></tr>
+               
+            </table>
+                    <table>
+            
+               <tr> <h1>סניפים</h1></tr>
+            
+                <tr id="tr" ><td>ראשון לציון-הברקת 10 -מספר טלפון-0501246521</td></tr>
+               <tr id="tr"> <td>כפר סבא-הגליל 36-מספר טלפון-0524565224<td></tr>
+                <tr id="tr"><td>פתח תקווה-יהודה הלוי 26-מספר טלפון-0586412089</td></tr>
+                
+            </table>
+            
+            
+            <p >כל הזכויות שמורות &copy; 2023 חנות הכלבים.</p>
+        </div>
+            </footer>
+           </body>
+           </html>
+
+        

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>תשלום בכרטיס אשראי</title>
+  <link rel="stylesheet" href="./home.css">
+  <style>
+    footer
+    {
+        background-color: #333;
+    color: #fff;
+    align-items: center;
+    text-align: center;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+     justify-content:right;
+    }
+    .container {
+      width: 450px;
+      margin: 50px auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 50px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      height: inherit;
+    }
+    
+   
+    
+    input[type="text"],
+    input[type="number"],
+    input[type="password"] {
+      width: 90%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 50px;
+      margin-bottom: 10px;
+    }
+    
+    .btn {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    
+    .btn:hover {
+      background-color: #45a049;
+    }
+    #h1{
+       color: #fff;
+    }
+  </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="./home.html"><img  src="./image/לוגו-לאתר.png" alt="logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li> <a class="shop" href="./home5.html"><img width="40px"
+                    height="40px" src="./image/download.png" alt=""></a></li>
+                <li><a href="./home7.html">כניסה </a></li>
+                <li><a href="./home4.html">הכלבים שלנו</a></li>
+                <li><a href="./home3.html">מוצרים</a></li>
+                <li><a href="./home2.html">צור קשר</a></li>
+                
+            </ul>
+        </nav>
+    
+
+</header>
+  <div class="container">
+    <h1 id="h1">תשלום בכרטיס אשראי</h1>
+    <form action="./home10.html">
+      <label for="cardNumber">מספר כרטיס אשראי</label>
+      <input type="text" id="cardNumber" name="cardNumber" placeholder="מספר כרטיס אשראי" required>
+      
+      <label for="expirationDate">תוקף כרטיס</label>
+      <input type="text" id="expirationDate" name="expirationDate" placeholder="תוקף כרטיס (MM/YY)" required>
+      
+      <label for="idNumber">תעודת זהות</label>
+      <input type="text" id="idNumber" name="idNumber" placeholder="תעודת זהות" required>
+      
+      <label for="cvv">CVV</label>
+      <input type="password" id="cvv" name="cvv" placeholder="CVV" required>
+      
+      <input type="submit" value="תשלום" class="btn">
+    </form>
+  </div>
+  <footer>
+    <table >
+   <tr> <h1 id="h1">שעות פעילות</h1></tr>
+    
+    
+       <tr> <td>יום ראשון-8:00-17:00</td></tr>
+        <tr><td >יום שני-:8:00-17:00</td></tr>
+        <tr><td>יום שלישי-8:00-17:00</td></tr>
+       <tr> <td>יום רביעי-8:00-17:00</td></tr>
+        <tr><td>יום חמישי-8:00-17:00</td></tr>
+        <tr><td>יום שישי-8:00-15:00</td></tr>
+        <tr><td>יום שבת-סגור</td></tr>
+   
+</table>
+        <table>
+
+   <tr> <h1 id="h1">סניפים</h1></tr>
+
+    <tr><td>ראשון לציון-הברקת 10 -מספר טלפון-0501246521</td></tr>
+   <tr> <td>כפר סבא-הגליל 36-מספר טלפון-0524565224<td></tr>
+    <tr><td>פתח תקווה-יהודה הלוי 26-מספר טלפון-0586412089</td></tr>
+    
+</table>
+
+
+<p >כל הזכויות שמורות &copy; 2023 חנות הכלבים.</p>
+</footer>
+</body>
+</html>
